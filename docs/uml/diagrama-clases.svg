@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="770" viewBox="0 0 1400 770">
+  <!-- Diagrama de clases UML del patrón Simple Factory (El establo del reino) -->
+  <defs>
+    <style>
+      text{font-family:'Segoe UI','Segoe UI Emoji',Arial,Helvetica,sans-serif}
+      .h1{font-size:28px;font-weight:700;fill:#fff}
+      .h2{font-size:15px;fill:#fff;opacity:.92}
+      .ley{font-size:12px;fill:#fff;opacity:.9;text-anchor:end}
+      .nom{font-size:16px;font-weight:700;fill:#fff;text-anchor:middle}
+      .est{font-size:12px;font-style:italic;fill:#fff;text-anchor:middle}
+      .m{font-family:Consolas,'Courier New',monospace;font-size:13px;fill:#1f2937}
+      .b{font-weight:700}
+      .etq{font-size:12.5px;font-weight:600;fill:#374151}
+      .ct{font-size:16px;font-weight:700;fill:#1f2937}
+      .cx{font-size:13px;fill:#4b5563}
+      .ico{font-size:30px;text-anchor:middle}
+    </style>
+    <marker id="realizacion" viewBox="0 0 20 20" refX="19" refY="10" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L19,10 L1,19 Z" fill="#fff" stroke="#374151" stroke-width="1.6"/></marker>
+    <marker id="flecha" viewBox="0 0 20 20" refX="18" refY="10" markerWidth="12" markerHeight="12" orient="auto"><path d="M2,2 L18,10 L2,18" fill="none" stroke="#374151" stroke-width="2.2"/></marker>
+    <marker id="flechaCrea" viewBox="0 0 20 20" refX="18" refY="10" markerWidth="12" markerHeight="12" orient="auto"><path d="M2,2 L18,10 L2,18" fill="none" stroke="#B45309" stroke-width="2.2"/></marker>
+    <filter id="sombra" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="1400" height="770" fill="#FFFBF2"/>
+  <rect width="1400" height="84" fill="#B45309"/>
+  <text x="36" y="44" class="h1">🏭 Simple Factory · Diagrama de clases</text>
+  <text x="38" y="70" class="h2">Caso de uso: alquilar una montura (la fábrica elige la clase concreta a partir de la opción recibida)</text>
+  <text x="1370" y="34" class="ley">−  privado   +  público   ~  paquete   subrayado = static</text>
+  <text x="1370" y="52" class="ley">┄▷ realización   ┄&gt; dependencia «create»/«usa»</text>
+  <text x="1370" y="70" class="ley">──&gt; asociación (campo)</text>
+  <path d="M330 194 L460 194" fill="none" stroke="#374151" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+  <path d="M270 140 L270 112 L1175 112 L1175 140" fill="none" stroke="#374151" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+  <path d="M880 220 L980 220" fill="none" stroke="#374151" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+  <path d="M460 271.2 L387.6 271.2 L387.6 440" fill="none" stroke="#374151" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+  <path d="M720 440 L720 390 L1175 390 L1175 334" fill="none" stroke="#374151" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#realizacion)"/>
+  <path d="M990 440 L990 390 L1175 390 L1175 334" fill="none" stroke="#374151" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#realizacion)"/>
+  <path d="M1260 440 L1260 390 L1175 390 L1175 334" fill="none" stroke="#374151" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#realizacion)"/>
+  <path d="M552.4 300 L552.4 584 L720 584 L720 546" fill="none" stroke="#B45309" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flechaCrea)"/>
+  <path d="M552.4 300 L552.4 584 L990 584 L990 546" fill="none" stroke="#B45309" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flechaCrea)"/>
+  <path d="M552.4 300 L552.4 584 L1260 584 L1260 546" fill="none" stroke="#B45309" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flechaCrea)"/>
+  <g transform="translate(30 140)" filter="url(#sombra)">
+    <rect width="300" height="180" rx="10" fill="#fff" stroke="#6B7280" stroke-width="2.5"/>
+    <path d="M0 46 V10 a10 10 0 0 1 10 -10 H290 a10 10 0 0 1 10 10 V46 Z" fill="#6B7280"/>
+    <text x="150" y="19" class="est">«cliente» 🧑‍🌾</text>
+    <text x="150" y="38" class="nom">Establo</text>
+    <text x="14" y="68" class="m">− nombre: String</text>
+    <text x="14" y="88" class="m">− oroRecaudado: int</text>
+    <text x="14" y="108" class="m">− monturasAlquiladas: int</text>
+    <line x1="0" y1="120" x2="300" y2="120" stroke="#6B7280" stroke-width="1.5"/>
+    <text x="14" y="144" class="m">+ alquilar(opcion, leguas): Montura</text>
+    <text x="14" y="166" class="m">+ obtenerOroRecaudado(): int</text>
+  </g>
+  <g transform="translate(460 140)" filter="url(#sombra)">
+    <rect width="420" height="160" rx="10" fill="#fff" stroke="#B45309" stroke-width="2.5"/>
+    <path d="M0 46 V10 a10 10 0 0 1 10 -10 H410 a10 10 0 0 1 10 10 V46 Z" fill="#B45309"/>
+    <text x="210" y="19" class="est">«fábrica simple» 🏭</text>
+    <text x="210" y="38" class="nom">FabricaDeMonturas</text>
+    <text x="14" y="68" class="m" text-decoration="underline">+ CABALLO, LOBO, GRIFO: String</text>
+    <text x="14" y="88" class="m" text-decoration="underline">− OPCIONES: List&lt;String&gt;</text>
+    <line x1="0" y1="100" x2="420" y2="100" stroke="#B45309" stroke-width="1.5"/>
+    <rect x="6" y="108" width="408" height="22" rx="5" fill="#FEF3C7"/>
+    <text x="14" y="124" class="m b" text-decoration="underline" style="fill:#78350F">+ crear(opcion: String): Montura</text>
+    <text x="14" y="146" class="m" text-decoration="underline">+ opcionesAdmitidas(): List&lt;String&gt;</text>
+  </g>
+  <g transform="translate(980 140)" filter="url(#sombra)">
+    <rect width="390" height="194" rx="10" fill="#fff" stroke="#D97706" stroke-width="2.5"/>
+    <path d="M0 46 V10 a10 10 0 0 1 10 -10 H380 a10 10 0 0 1 10 10 V46 Z" fill="#D97706"/>
+    <text x="195" y="19" class="est">«interface» · Producto</text>
+    <text x="195" y="38" class="nom">Montura</text>
+    <text x="14" y="70" class="m">+ obtenerNombre(): String</text>
+    <text x="14" y="92" class="m">+ obtenerVelocidad(): int</text>
+    <text x="14" y="114" class="m">+ obtenerPrecioEnOro(): int</text>
+    <text x="14" y="136" class="m">+ puedeVolar(): boolean</text>
+    <text x="14" y="158" class="m">+ calcularHorasDeViaje(leguas: int): int</text>
+    <text x="14" y="180" class="m">+ describir(): String</text>
+  </g>
+  <g transform="translate(150 440)" filter="url(#sombra)">
+    <rect width="330" height="84" rx="10" fill="#fff" stroke="#B91C1C" stroke-width="2.5"/>
+    <path d="M0 46 V10 a10 10 0 0 1 10 -10 H320 a10 10 0 0 1 10 10 V46 Z" fill="#B91C1C"/>
+    <text x="165" y="19" class="est">«excepción» ⚠️</text>
+    <text x="165" y="38" class="nom">IllegalArgumentException</text>
+    <text x="14" y="70" class="m">opción vacía o desconocida</text>
+  </g>
+  <g transform="translate(600 440)" filter="url(#sombra)">
+    <rect width="240" height="106" rx="10" fill="#fff" stroke="#D97706" stroke-width="2.5"/>
+    <path d="M0 46 V10 a10 10 0 0 1 10 -10 H230 a10 10 0 0 1 10 10 V46 Z" fill="#D97706"/>
+    <text x="120" y="19" class="est">«producto concreto» 🐴</text>
+    <text x="120" y="38" class="nom">Caballo</text>
+    <text x="14" y="70" class="m">~ Caballo()</text>
+    <text x="14" y="92" class="m">4 leguas/h · 10 de oro</text>
+  </g>
+  <g transform="translate(870 440)" filter="url(#sombra)">
+    <rect width="240" height="106" rx="10" fill="#fff" stroke="#D97706" stroke-width="2.5"/>
+    <path d="M0 46 V10 a10 10 0 0 1 10 -10 H230 a10 10 0 0 1 10 10 V46 Z" fill="#D97706"/>
+    <text x="120" y="19" class="est">«producto concreto» 🐺</text>
+    <text x="120" y="38" class="nom">LoboGigante</text>
+    <text x="14" y="70" class="m">~ LoboGigante()</text>
+    <text x="14" y="92" class="m">6 leguas/h · 25 de oro</text>
+  </g>
+  <g transform="translate(1140 440)" filter="url(#sombra)">
+    <rect width="240" height="106" rx="10" fill="#fff" stroke="#D97706" stroke-width="2.5"/>
+    <path d="M0 46 V10 a10 10 0 0 1 10 -10 H230 a10 10 0 0 1 10 10 V46 Z" fill="#D97706"/>
+    <text x="120" y="19" class="est">«producto concreto» 🦅</text>
+    <text x="120" y="38" class="nom">Grifo</text>
+    <text x="14" y="70" class="m">~ Grifo()</text>
+    <text x="14" y="92" class="m">12 leguas/h · vuela · 60 oro</text>
+  </g>
+  <text x="395" y="186" class="etq" text-anchor="middle">«usa» crear()</text>
+  <text x="700" y="105" class="etq" text-anchor="middle">«usa» solo la interfaz</text>
+  <text x="930" y="212" class="etq" text-anchor="middle">«devuelve»</text>
+  <text x="335.6" y="380" class="etq">«lanza»</text>
+  <text x="1199" y="374" class="etq">implements</text>
+  <text x="900" y="604" class="etq" text-anchor="middle" style="fill:#92400E">«create»: el único lugar con new Caballo(), new LoboGigante() y new Grifo()</text>
+  <g transform="translate(30 630)"><rect width="430" height="110" rx="14" fill="#fff" stroke="#FCD34D" stroke-width="2"/><circle cx="44" cy="54" r="28" fill="#FEF3C7"/><text x="44" y="65" class="ico">🏭</text><text x="86" y="46" class="ct">Creación centralizada</text><text x="86" y="68" class="cx">Un solo switch decide qué clase crear</text><text x="86" y="86" class="cx">a partir de la opción recibida.</text></g>
+  <g transform="translate(485 630)"><rect width="430" height="110" rx="14" fill="#fff" stroke="#FCD34D" stroke-width="2"/><circle cx="44" cy="54" r="28" fill="#FEF3C7"/><text x="44" y="65" class="ico">🧩</text><text x="86" y="46" class="ct">Interfaz común</text><text x="86" y="68" class="cx">crear() devuelve Montura: el cliente no</text><text x="86" y="86" class="cx">conoce Caballo, LoboGigante ni Grifo.</text></g>
+  <g transform="translate(940 630)"><rect width="430" height="110" rx="14" fill="#fff" stroke="#FCD34D" stroke-width="2"/><circle cx="44" cy="54" r="28" fill="#FEF3C7"/><text x="44" y="65" class="ico">⚠️</text><text x="86" y="46" class="ct">Opción inválida</text><text x="86" y="68" class="cx">IllegalArgumentException con la lista</text><text x="86" y="86" class="cx">de opciones admitidas; nunca null.</text></g>
+</svg>

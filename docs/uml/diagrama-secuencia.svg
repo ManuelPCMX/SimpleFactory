@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1018" viewBox="0 0 1240 1018">
+  <!-- Diagrama de secuencia UML del patrón Simple Factory: El establo del reino -->
+  <defs>
+    <style>
+      text{font-family:'Segoe UI','Segoe UI Emoji',Arial,Helvetica,sans-serif}
+      .h1{font-size:28px;font-weight:700;fill:#fff}
+      .h2{font-size:15px;fill:#fff;opacity:.92}
+      .pn{font-size:14.5px;font-weight:700;fill:#fff;text-anchor:middle}
+      .pe{font-size:12px;font-style:italic;fill:#fff;text-anchor:middle}
+      .msg{font-family:Consolas,'Courier New',monospace;font-size:13.5px;fill:#1f2937;text-anchor:middle}
+      .ret{font-family:Consolas,'Courier New',monospace;font-size:13px;fill:#6B7280;text-anchor:middle;font-style:italic}
+      .num{font-size:12px;font-weight:700;fill:#fff;text-anchor:middle}
+      .nota{font-size:13px;fill:#78350F}
+      .marco{font-size:13px;font-weight:700;fill:#78350F}
+    </style>
+    <marker id="llamada" viewBox="0 0 20 20" refX="18" refY="10" markerWidth="11" markerHeight="11" orient="auto"><path d="M1,2 L19,10 L1,18 Z" fill="#1f2937"/></marker>
+    <marker id="retorno" viewBox="0 0 20 20" refX="18" refY="10" markerWidth="11" markerHeight="11" orient="auto"><path d="M2,2 L18,10 L2,18" fill="none" stroke="#6B7280" stroke-width="2.2"/></marker>
+    <marker id="crear" viewBox="0 0 20 20" refX="18" refY="10" markerWidth="11" markerHeight="11" orient="auto"><path d="M2,2 L18,10 L2,18" fill="none" stroke="#1f2937" stroke-width="2.2"/></marker>
+    <marker id="error" viewBox="0 0 20 20" refX="18" refY="10" markerWidth="11" markerHeight="11" orient="auto"><path d="M2,2 L18,10 L2,18" fill="none" stroke="#B91C1C" stroke-width="2.2"/></marker>
+    <filter id="sombra" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="1240" height="1018" fill="#FFFBF2"/>
+  <rect width="1240" height="84" fill="#B45309"/>
+  <text x="36" y="44" class="h1">🏭 Simple Factory · Diagrama de secuencia</text>
+  <text x="38" y="70" class="h2">Flujo: el establo pide una montura por su opción; la fábrica elige, crea y devuelve la interfaz</text>
+  <g stroke="#9CA3AF" stroke-width="1.6" stroke-dasharray="6 6">
+    <line x1="130" y1="164" x2="130" y2="908"/>
+    <line x1="440" y1="164" x2="440" y2="908"/>
+    <line x1="750" y1="164" x2="750" y2="908"/>
+    <line x1="1070" y1="406" x2="1070" y2="908"/>
+  </g>
+  <rect x="40" y="646" width="860" height="252" rx="4" fill="none" stroke="#B45309" stroke-width="1.6"/>
+  <path d="M40 646 H227.6 V660 L215.6 672 H40 Z" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="50" y="664" class="marco">alt [opción inválida]</text>
+  <rect x="20" y="100" width="220" height="64" rx="12" fill="#6B7280" filter="url(#sombra)"/>
+  <text x="130" y="124" class="pe">🧑 jugador</text><text x="130" y="148" class="pn">: DemostracionFabricaSimple</text>
+  <rect x="345" y="100" width="190" height="64" rx="12" fill="#4B5563" filter="url(#sombra)"/>
+  <text x="440" y="124" class="pe">🧑‍🌾 cliente</text><text x="440" y="148" class="pn">establo : Establo</text>
+  <rect x="655" y="100" width="190" height="64" rx="12" fill="#B45309" filter="url(#sombra)"/>
+  <text x="750" y="124" class="pe">🏭 fábrica simple</text><text x="750" y="148" class="pn">FabricaDeMonturas</text>
+  <rect x="975" y="358" width="190" height="48" rx="12" fill="#D97706" filter="url(#sombra)"/>
+  <text x="1070" y="377" class="pe">🦅 producto concreto</text><text x="1070" y="396" class="pn">montura : Grifo</text>
+  <rect x="432" y="198" width="16" height="306" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="742" y="250" width="16" height="196" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="432" y="698" width="16" height="176" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="742" y="750" width="16" height="62" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <line x1="138" y1="202" x2="430" y2="202" stroke="#1f2937" stroke-width="2" marker-end="url(#llamada)"/>
+  <circle cx="160" cy="190" r="11" fill="#B45309"/><text x="160" y="194" class="num">1</text>
+  <text x="298" y="192" class="msg">alquilar("grifo", 24)</text>
+  <line x1="448" y1="254" x2="740" y2="254" stroke="#B45309" stroke-width="2.6" marker-end="url(#llamada)"/>
+  <circle cx="470" cy="242" r="11" fill="#B45309"/><text x="470" y="246" class="num">2</text>
+  <text x="608" y="244" class="msg" style="fill:#78350F;font-weight:700;">crear("grifo")</text>
+  <path d="M758 306 H820 V328 H772" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#llamada)"/>
+  <circle cx="842" cy="316" r="11" fill="#B45309"/><text x="842" y="320" class="num">3</text>
+  <text x="862" y="321" class="msg" style="text-anchor:start;">switch (opcion)</text>
+  <line x1="758" y1="382" x2="973" y2="382" stroke="#1f2937" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#crear)"/>
+  <circle cx="780" cy="370" r="11" fill="#B45309"/><text x="780" y="374" class="num">4</text>
+  <text x="879.5" y="372" class="msg">«create»</text>
+  <text x="879.5" y="399" class="ret" style="font-size:12px;">new Grifo()</text>
+  <line x1="742" y1="440" x2="450" y2="440" stroke="#6B7280" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#retorno)"/>
+  <circle cx="720" cy="428" r="11" fill="#B45309"/><text x="720" y="432" class="num">5</text>
+  <text x="582" y="430" class="ret">montura : Montura</text>
+  <text x="582" y="457" class="ret" style="font-size:12px;">se devuelve la interfaz</text>
+  <line x1="432" y1="498" x2="140" y2="498" stroke="#6B7280" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#retorno)"/>
+  <circle cx="410" cy="486" r="11" fill="#B45309"/><text x="410" y="490" class="num">6</text>
+  <text x="272" y="488" class="ret">montura : Montura</text>
+  <line x1="138" y1="550" x2="1060" y2="550" stroke="#1f2937" stroke-width="2" marker-end="url(#llamada)"/>
+  <circle cx="160" cy="538" r="11" fill="#B45309"/><text x="160" y="542" class="num">7</text>
+  <text x="453" y="540" class="msg">calcularHorasDeViaje(24)</text>
+  <line x1="1062" y1="602" x2="140" y2="602" stroke="#6B7280" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#retorno)"/>
+  <circle cx="1040" cy="590" r="11" fill="#B45309"/><text x="1040" y="594" class="num">8</text>
+  <text x="427" y="592" class="ret">2 (horas)</text>
+  <line x1="138" y1="702" x2="430" y2="702" stroke="#1f2937" stroke-width="2" marker-end="url(#llamada)"/>
+  <circle cx="160" cy="690" r="11" fill="#B45309"/><text x="160" y="694" class="num">9</text>
+  <text x="298" y="692" class="msg">alquilar("dragon", 24)</text>
+  <line x1="448" y1="754" x2="740" y2="754" stroke="#1f2937" stroke-width="2" marker-end="url(#llamada)"/>
+  <circle cx="470" cy="742" r="11" fill="#B45309"/><text x="470" y="746" class="num">10</text>
+  <text x="608" y="744" class="msg">crear("dragon")</text>
+  <line x1="742" y1="806" x2="450" y2="806" stroke="#B91C1C" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#error)"/>
+  <circle cx="720" cy="794" r="11" fill="#B45309"/><text x="720" y="798" class="num">11</text>
+  <text x="582" y="796" class="ret" style="fill:#B91C1C;font-weight:700;">IllegalArgumentException</text>
+  <text x="582" y="823" class="ret" style="font-size:12px;fill:#B91C1C;">Montura desconocida: «dragon»</text>
+  <line x1="432" y1="868" x2="140" y2="868" stroke="#B91C1C" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#error)"/>
+  <circle cx="410" cy="856" r="11" fill="#B45309"/><text x="410" y="860" class="num">12</text>
+  <text x="272" y="858" class="ret" style="fill:#B91C1C;font-weight:700;">IllegalArgumentException</text>
+  <text x="272" y="885" class="ret" style="font-size:12px;fill:#B91C1C;">no se cobra el alquiler</text>
+  <path d="M40 924 H1180 L1196 940 V988 H40 Z" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="56" y="948" class="nota">🔁 Con <tspan font-weight="700">"caballo"</tspan> o <tspan font-weight="700">"lobo"</tspan> solo cambia el paso 4: la fábrica crea un <tspan font-weight="700">Caballo</tspan> o un <tspan font-weight="700">LoboGigante</tspan>. El resto del flujo es idéntico.</text>
+  <text x="56" y="972" class="nota">🧩 El <tspan font-weight="700">Establo</tspan> nunca ve la clase concreta: recibe y usa la interfaz <tspan font-weight="700">Montura</tspan>.</text>
+</svg>
